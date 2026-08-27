@@ -1,4 +1,4 @@
-# CRUD API
+# ProductHub API
 
 Este projeto consiste em uma API RESTful para o gerenciamento de produtos, desenvolvida como um projeto pessoal com o objetivo de consolidar conhecimentos em desenvolvimento backend, integração com bancos de dados relacionais e arquitetura de software utilizando o ecossistema Spring.
 
@@ -24,6 +24,7 @@ O desenvolvimento focou na compreensão do ciclo de vida de uma requisição HTT
 ## Tecnologias Utilizadas
 
 ### Backend e Frameworks
+
 * **Java 25:** Utilização de recursos modernos da linguagem e da JVM.
 * **Spring Boot 4.0.3:** Framework central para agilidade no desenvolvimento e inversão de controle.
 * **Spring Data JPA:** Abstração da camada de dados para redução de código boilerplate.
@@ -31,9 +32,11 @@ O desenvolvimento focou na compreensão do ciclo de vida de uma requisição HTT
 * **Jakarta Persistence (JPA):** Padronização da persistência de dados em Java.
 
 ### Banco de Dados
+
 * **Microsoft SQL Server:** SGBD relacional utilizado para o armazenamento seguro e estruturado das informações.
 
 ### Ferramentas e Documentação
+
 * **SpringDoc OpenAPI (Swagger):** Gerador de documentação técnica e interface de testes.
 * **Gradle:** Gestor de dependências e automação de builds.
 * **Azure Data Studio / SQL Server Configuration Manager:** Ferramentas para administração, monitoramento de rede (TCP/IP) e análise de queries.
@@ -44,9 +47,9 @@ O desenvolvimento focou na compreensão do ciclo de vida de uma requisição HTT
 
 A solução foi estruturada em camadas para garantir a separação de responsabilidades:
 
-1.  **Entity:** Representação fiel das tabelas do banco de dados no modelo orientado a objetos.
-2.  **Repository:** Interface que estende o JpaRepository para operações de persistência e consultas customizadas.
-3.  **Controller:** Camada de entrada que gerencia as rotas, interpreta as requisições e retorna as respostas adequadas ao cliente.
+1. **Entity:** Representação fiel das tabelas do banco de dados no modelo orientado a objetos.
+2. **Repository:** Interface que estende o JpaRepository para operações de persistência e consultas customizadas.
+3. **Controller:** Camada de entrada que gerencia as rotas, interpreta as requisições e retorna as respostas adequadas ao cliente.
 
 ---
 
@@ -55,6 +58,5 @@ Este projeto representa um marco importante no estudo de tecnologias Java, servi
 ## Perspectivas futuras
 
 Como parte do processo de evolução contínua deste projeto, está prevista a transição de um modelo de dados simplificado para um ecossistema relacional mais complexo.
-
 
 Esta etapa contemplará a implementação de novas entidades e a normalização da base de dados, estabelecendo associações estratégicas (como relacionamentos de um-para-muitos e muitos-para-um). O objetivo é simular cenários de negócios reais, onde a segmentação da informação em entidades distintas garante a integridade referencial, reduz a redundância de dados e permite uma escalabilidade organizada da aplicação.
